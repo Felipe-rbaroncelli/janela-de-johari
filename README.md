@@ -1,9 +1,16 @@
 # Janela de Johari
 
-Projeto de autoconhecimento do portfólio escolar de Felipe Rezende Baroncelli. A atividade compara como me vejo com as percepções de pessoas que convivem comigo.
+**Felipe Rezende Baroncelli · 12/11/2026**
 
-## Registro da atividade
+Atividade de autoconhecimento feita em sala. A Janela de Johari organiza características em quatro áreas para comparar como me vejo e como os outros me veem.
 
-A inclusão do material feito em sala está pendente.
+| Área | Características registradas |
+| --- | --- |
+| Aberta | Amigável, comunicativo, curioso, ansioso, criativo, educado e comprometido |
+| Ponto cego | Visionário |
+| Oculta | Organizado e observador |
+| Desconhecida | Calmo |
+
+![Registro da Janela de Johari preenchida em sala](janela-de-johari.jpeg)
 
 [Voltar ao portfólio](https://felipe-rbaroncelli.github.io/portfolio/#entregas)
